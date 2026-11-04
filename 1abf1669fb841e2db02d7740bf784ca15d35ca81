@@ -1,5 +1,29 @@
 {
-  "comments": [],
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "f1d1e0ff_c9099504",
+        "filename": "overlay/NfcOverlayVermeer/AndroidManifest.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 6,
+      "author": {
+        "id": 34560
+      },
+      "writtenOn": "2026-11-04T11:36:09Z",
+      "side": 1,
+      "message": "mondrian?",
+      "range": {
+        "startLine": 6,
+        "startChar": 37,
+        "endLine": 6,
+        "endChar": 45
+      },
+      "revId": "1abf1669fb841e2db02d7740bf784ca15d35ca81",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ],
   "submitRequirementResults": [
     {
       "submitRequirement": {
