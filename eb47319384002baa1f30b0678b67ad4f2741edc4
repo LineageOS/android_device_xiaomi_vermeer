@@ -16,6 +16,24 @@
       "message": "waiting I2086e931b2cf11a41f32158d4ac3ba1df4a251b9",
       "revId": "eb47319384002baa1f30b0678b67ad4f2741edc4",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "4e999c2c_3e45c648",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35315
+      },
+      "writtenOn": "2026-12-30T17:27:24Z",
+      "side": 1,
+      "message": "why? if I remember correctly, no camera blobs depend on it",
+      "parentUuid": "03b5c969_0619bfdd",
+      "revId": "eb47319384002baa1f30b0678b67ad4f2741edc4",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
